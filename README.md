@@ -1,6 +1,6 @@
 # Exam_paper_leak_dashboard
 Interactive dashboard tracking exam paper leak incidents across India (2004–2026), comparing patterns across government eras, states, and enforcement actions.
-cat > README.md << 'EOF'
+
 # India Exam Paper Leak Dashboard (2004–2026)
 
 An interactive dashboard tracking documented exam paper leak incidents across India, built to explore patterns across government eras, states, and enforcement responses.
