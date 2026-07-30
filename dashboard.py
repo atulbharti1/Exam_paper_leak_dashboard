@@ -247,3 +247,28 @@ fig_actions_era = make_pct_bar(action_era_counts, 'count', 'action_taken',
                                 "Share of Actions Taken, Split by Era",
                                 color_col='era', color_map=ERA_COLORS, height=500)
 st.plotly_chart(fig_actions_era, width='stretch')
+
+
+st.divider()
+
+st.subheader("Connect with Me")
+
+st.markdown(
+    """
+    <div style='text-align: center; padding: 20px 0;'>
+        <p style='font-size: 18px; margin-bottom: 15px;'>
+            Built by <b>Atul Bharti</b>
+        </p>
+        <p>
+            <a href='https://www.linkedin.com/in/atul-bharti-/' target='_blank' style='margin: 0 15px; text-decoration: none; color: #2B2B2B;'>LinkedIn</a>
+            &nbsp;•&nbsp;
+            <a href='https://github.com/atulbharti1' target='_blank' style='margin: 0 15px; text-decoration: none; color: #2B2B2B;'>GitHub</a>
+            &nbsp;•&nbsp;
+            <a href='https://www.instagram.com/trailsofatul/' target='_blank' style='margin: 0 15px; text-decoration: none; color: #2B2B2B;'>Instagram</a>
+            &nbsp;•&nbsp;
+            <a href='https://www.youtube.com/@atulbharti1' target='_blank' style='margin: 0 15px; text-decoration: none; color: #2B2B2B;'>YouTube</a>
+        </p>
+    </div>
+    """,
+    unsafe_allow_html=True
+)
